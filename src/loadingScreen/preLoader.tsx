@@ -31,7 +31,7 @@ const Preloader: React.FC = () => {
                     clearInterval(interval);
                     setTimeout(() => {
                         setFinished(true);
-                    }, 200);
+                    }, 3500);
                 }
             }, 200);
         });

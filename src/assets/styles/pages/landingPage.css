@@ -1,0 +1,305 @@
+/* Landing Page */
+
+.starting-page {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #000, #1a1a1a);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 1000;
+}
+
+.player-name-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.player-name-input {
+  padding: 12px 20px;
+  font-size: 16px;
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #3498db;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.player-name-input:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.player-name-display {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.player-count-slider {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.player-count-slider label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.player-count-slider input {
+  width: 100%;
+}
+
+.private-room-checkbox {
+  margin-bottom: 16px;
+}
+
+.private-room-checkbox label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.private-room-checkbox input {
+  margin: 0;
+}
+
+.edit-icon {
+  cursor: pointer;
+  color: #3498db;
+  font-size: 18px;
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 14px;
+}
+
+/* Room List Styling */
+.room-list {
+  margin-top: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 800px;
+  width: 90%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.room-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.room-list-header h3 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-bar {
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #3498db;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.search-bar:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.create-room-button {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #3498db;
+  background-color: transparent;
+  border: 2px solid #3498db;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.create-room-button:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1001;
+}
+
+.overlay-content {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.overlay-content h3 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.starting-page-input {
+  padding: 12px 20px;
+  font-size: 16px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #3498db;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: background-color 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.starting-page-input:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sample-options {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.sample-option {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sample-option:hover {
+  background-color: #2980b9;
+}
+
+.overlay-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.confirm-button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background-color: #27ae60;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.confirm-button:hover {
+  background-color: #219653;
+}
+
+.cancel-button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background-color: #e74c3c;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-button:hover {
+  background-color: #c0392b;
+}
+
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.room-table th,
+.room-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.room-table th {
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.room-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.join-room-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.join-room-button:hover {
+  background-color: #2980b9;
+}
+
+.no-rooms-message {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 16px;
+}

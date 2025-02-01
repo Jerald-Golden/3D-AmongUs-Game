@@ -1,9 +1,11 @@
 import React, { useState } from "react";
+
 import Game from "./game/game";
 import Preloader from "./loadingScreen/preLoader";
-import { RoomProvider } from "./multiplayer/roomContext";
 import UI from "./ui/ui";
-import StartingPage from "./ui/game/startPage";
+import LandingPage from "./ui/game/landingPage";
+
+import { RoomProvider } from "./multiplayer/roomContext";
 import { useRoomData } from "./store/store";
 import { LobbyProvider } from "./multiplayer/lobbyContext";
 
@@ -31,7 +33,7 @@ const App: React.FC = () => {
         </RoomProvider>
       ) : (
         <LobbyProvider>
-          <StartingPage onEnterGame={handleEnterGame} />
+          <LandingPage onEnterGame={handleEnterGame} />
         </LobbyProvider>
       )}
     </>

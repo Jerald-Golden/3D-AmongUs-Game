@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+html,
+body,
+canvas {
+  font-family: "Luckiest Guy";
+  width: 100%;
+  max-height: 100vh;
+  height: 100vw;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+@import url("./game/chatMenu.css");
+@import url("./pages/landingPage.css");
+@import url("./pages/loadingPage.css");

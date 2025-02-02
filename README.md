@@ -48,3 +48,36 @@
 
 - **Name Validation**:
   - Added name validation on the starting page to prevent the use of banned names (names reserved for development).
+ 
+## January 19, 2025
+
+- **Banned Names**:
+  - Added "system" to the list of banned names.
+  - Simplified the error message when invalid names are entered.
+
+- **Game Performance Enhancements**:
+  - Optimized player controls and overall game performance.
+
+## January 25, 2025
+
+- **Environment Setup**:
+  - Removed the Sky component from the game for visual improvement.
+  - Adjusted fog parameters to enhance the environment’s atmosphere.
+
+- **Map Models**:
+  - Updated map models in both the preloader and map components for better visual quality.
+  - Added a collider model to improve collision handling within the map.
+
+## January 30, 2025
+
+- **Room Management**:
+  - Implemented room management features.
+  - Added Room creation and joining feature to the game.
+
+## February 1, 2025
+
+- **Name Generator Update**:
+  - Enhanced random name generation by adding new adjectives and nouns for more variety in player names.
+
+- **Styles and Structure Refactor**:
+  - Updated Landing page and loading page styles to improve UI presentation.

@@ -74,8 +74,9 @@ const ChatUI = () => {
                     value={inputMessage}
                     onChange={(e) => setInputMessage(e.target.value)}
                     placeholder="Type a message..."
+                    tabIndex={-1}
                 />
-                <button onClick={sendMessage}>Send</button>
+                <button tabIndex={-1} onClick={sendMessage}>Send</button>
             </div>
         </div>
     );

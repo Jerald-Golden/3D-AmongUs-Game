@@ -2,6 +2,8 @@ import React, { createContext, useContext, useEffect, useRef, useState } from "r
 import { Client, Room } from "colyseus.js";
 import { useRoomData } from "../store/store";
 
+import { COLYSEUS_SERVER_URL } from "../config/colyseus";
+
 interface RoomContextProps {
     room: Room | null;
 }
@@ -16,7 +18,7 @@ export const RoomProvider: React.FC<{ children: React.ReactNode }> = ({ children
     useEffect(() => {
         if (roomData.roomId) {
             const playerName = localStorage.getItem("playerName");
-            client.current = new Client("https://game-server-production-7250.up.railway.app");
+            client.current = new Client(COLYSEUS_SERVER_URL);
 
             client.current.joinById(roomData.roomId, { name: playerName, role: "player", roomData }).then((joinedRoom: any) => {
                 setRoom(joinedRoom);
@@ -48,7 +50,7 @@ export const RoomProvider: React.FC<{ children: React.ReactNode }> = ({ children
             // Initialize the client and join the room
             const playerName = localStorage.getItem("playerName");
 
-            client.current = new Client("https://game-server-production-7250.up.railway.app");
+            client.current = new Client(COLYSEUS_SERVER_URL);
             client.current.joinOrCreate("Room_handler", { name: playerName, role: "player", roomData }).then((joinedRoom: any) => {
                 setRoom(joinedRoom);
 

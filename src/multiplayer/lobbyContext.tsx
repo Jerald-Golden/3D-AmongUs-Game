@@ -1,6 +1,8 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { Client } from "colyseus.js";
 
+import { COLYSEUS_SERVER_URL } from "../config/colyseus";
+
 type Room = {
     roomId: string;
     name: string;
@@ -24,8 +26,7 @@ export const LobbyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const [client, setClient] = useState<Client | null>(null);
 
     useEffect(() => {
-        const SERVER_URL = "https://game-server-production-7250.up.railway.app";
-        const colyseusClient = new Client(SERVER_URL);
+        const colyseusClient = new Client(COLYSEUS_SERVER_URL);
         setClient(colyseusClient);
 
         colyseusClient.joinOrCreate("lobby_handler").then((lobby) => {

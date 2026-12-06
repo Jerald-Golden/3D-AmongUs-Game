@@ -81,3 +81,13 @@
 
 - **Styles and Structure Refactor**:
   - Updated Landing page and loading page styles to improve UI presentation.
+
+## December 7, 2025
+
+- **Vite migration**:
+  - Replaced Create React App (`react-scripts`) with **Vite** for faster local development.
+  - Dev command is now `npm run dev`; production output goes to `dist/`.
+
+- **Configurable game server**:
+  - Removed hardcoded Railway Colyseus URL.
+  - Server address is set with `VITE_COLYSEUS_SERVER_URL` in `.env` (see `.env.example`).

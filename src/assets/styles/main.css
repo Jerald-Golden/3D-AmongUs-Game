@@ -1,8 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+@import url("./game/chatMenu.css");
+@import url("./pages/landingPage.css");
+@import url("./pages/loadingPage.css");
+
 * {
   box-sizing: border-box;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
 
 html,
 body,
@@ -15,7 +18,3 @@ canvas {
   padding: 0;
   user-select: none;
 }
-
-@import url("./game/chatMenu.css");
-@import url("./pages/landingPage.css");
-@import url("./pages/loadingPage.css");
